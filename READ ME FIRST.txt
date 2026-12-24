@@ -1,0 +1,7 @@
+STORAGE EMPIRE for Windows
+
+1. Double-click StorageEmpire-Setup.exe
+2. If Windows shows a blue box: More info, then Run anyway
+3. Click through the setup, then Play now
+
+F11 switches between full screen and a window.
